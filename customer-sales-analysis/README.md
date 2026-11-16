@@ -20,3 +20,11 @@ Open the CSVs in Excel or another spreadsheet app to check the report independen
 | Inactive customers | Count roster IDs absent from the order file | 100 |
 
 The report uses exact decimal arithmetic for prices. Revenue is the sum of purchase prices; calculating profit would also require cost data.
+
+## Problem Statement
+
+An e-commerce company wants to understand what customers buy and how spending
+varies across product categories. Use Python’s built-in data structures to
+classify customers by total spending, identify the most frequently purchased
+products, and analyze purchasing patterns across categories. Present the
+findings in a report that can inform marketing and inventory decisions.
